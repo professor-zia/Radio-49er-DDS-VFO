@@ -1,0 +1,11 @@
+Write Arduino uno/nano code for:
+
+3-30 MHz direct conversion receiver consisting of:
+interrupt driven rotary encoder,
+Selectable tuning steps from 1 Hz to 1 MHz,
+400 kHz I2C 1602 LCD,
+AD9850 DDS VFO module with serial control using Arduino PORTB,
+AD9850 control signals on PORTB pins 8,9,10,11
+NE602 mixer,
+LM386 audio amplifier,
+1 kHz control loop.
